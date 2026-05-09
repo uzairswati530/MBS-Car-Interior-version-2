@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
 export function Hero() {
-  const headlineWords = "WHERE CRAFTSMANSHIP MEETS DESIRE".split(" ");
+  const headlineWords = "PURE BESPOKE".split(" ");
 
   return (
     <section id="home" className="relative h-screen w-full flex items-center justify-center overflow-hidden">
@@ -14,7 +14,7 @@ export function Hero() {
         <iframe
           src="https://player.vimeo.com/video/1190633689?background=1&autoplay=1&loop=1&byline=0&title=0&muted=1"
           allow="autoplay; fullscreen; picture-in-picture"
-          className="absolute top-1/2 left-1/2 w-[100vw] h-[56.25vw] min-h-[100vh] min-w-[177.77vh] -translate-x-1/2 -translate-y-1/2 pointer-events-none object-cover"
+          className="absolute top-1/2 left-1/2 w-[100vw] h-[177.77vw] min-h-[100vh] min-w-[56.25vh] -translate-x-1/2 -translate-y-1/2 pointer-events-none"
         />
       </div>
 
@@ -29,7 +29,7 @@ export function Hero() {
           Bespoke Interiors
         </motion.div>
 
-        <h1 className="font-serif text-[clamp(42px,6vw,84px)] font-light leading-[1.1] tracking-[0.02em] text-white mb-8 flex flex-wrap justify-center gap-[0.2em]">
+        <h1 className="font-serif text-[clamp(48px,8vw,120px)] font-light leading-[1.1] tracking-[0.02em] text-white mb-8 flex flex-wrap justify-center gap-[0.2em]">
           {headlineWords.map((word, i) => (
             <span key={i} className="overflow-hidden inline-block">
               <motion.span
@@ -52,9 +52,9 @@ export function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 3.2, duration: 0.8 }}
-          className="text-[14px] tracking-[0.15em] text-white/70 max-w-[500px] mb-12"
+          className="text-[14px] tracking-[0.15em] text-white/70 max-w-[400px] mb-12"
         >
-          Dubai&apos;s premier atelier for automotive interior transformation
+          Uncompromising detail for the world's finest automobiles.
         </motion.p>
 
         <motion.a
