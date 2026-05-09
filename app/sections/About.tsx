@@ -47,7 +47,7 @@ export function About() {
           >
             <motion.div style={{ y: y2 }} className="w-full h-full relative rotate-[2deg] rounded-xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1611821064430-0d40221e4e03?q=80&w=2070&auto=format&fit=crop"
+                src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?q=80&w=2070&auto=format&fit=crop"
                 alt="Artisan at work"
                 fill
                 className="object-cover"
