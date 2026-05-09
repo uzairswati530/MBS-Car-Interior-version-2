@@ -2,7 +2,6 @@
 
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import Image from "next/image";
 
 export function Craftsmanship() {
   const containerRef = useRef<HTMLElement>(null);
@@ -26,12 +25,10 @@ export function Craftsmanship() {
           className="relative h-[60vh] lg:h-[80vh] w-full rounded-lg overflow-hidden"
         >
           <motion.div style={{ y }} className="absolute inset-[-15%] w-[130%] h-[130%]">
-            <Image
-              src="https://images.unsplash.com/photo-1620883281044-f9eb793839eb?q=80&w=2070&auto=format&fit=crop"
-              alt="Craftsmanship Leather Detail"
-              fill
-              className="object-cover"
-              sizes="(max-width: 1024px) 100vw, 50vw"
+            <iframe
+              src="https://player.vimeo.com/video/1190633829?background=1&autoplay=1&loop=1&byline=0&title=0&muted=1"
+              allow="autoplay; fullscreen; picture-in-picture"
+              className="absolute top-1/2 left-1/2 w-[180%] h-[180%] -translate-x-1/2 -translate-y-1/2 pointer-events-none"
             />
           </motion.div>
         </motion.div>
