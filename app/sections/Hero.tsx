@@ -11,17 +11,11 @@ export function Hero() {
       {/* Background Video */}
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-gradient-to-b from-black/20 to-black/60 z-10" />
-        {/* Placeholder video. Replace src with actual luxury video */}
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          poster="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=2070&auto=format&fit=crop"
-          className="w-full h-full object-cover"
-        >
-          <source src="https://assets.mixkit.co/videos/preview/mixkit-close-up-of-the-leather-interior-of-a-sports-car-42738-large.mp4" type="video/mp4" />
-        </video>
+        <iframe
+          src="https://player.vimeo.com/video/1190633689?background=1&autoplay=1&loop=1&byline=0&title=0&muted=1"
+          allow="autoplay; fullscreen; picture-in-picture"
+          className="absolute top-1/2 left-1/2 w-[100vw] h-[56.25vw] min-h-[100vh] min-w-[177.77vh] -translate-x-1/2 -translate-y-1/2 pointer-events-none object-cover"
+        />
       </div>
 
       {/* Content */}
