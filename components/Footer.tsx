@@ -9,11 +9,15 @@ export function Footer() {
           {/* Column 1 */}
           <div className="flex flex-col items-start">
             <Link href="#home" className="mb-6 block">
-              <svg width="48" height="40" viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-white">
-                <path d="M20 0L24 8H16L20 0Z" fill="currentColor"/>
-                <path d="M12 4L16 12H8L12 4Z" fill="currentColor"/>
-                <path d="M28 4L32 12H24L28 4Z" fill="currentColor"/>
-                <text x="50%" y="28" textAnchor="middle" fill="currentColor" className="font-serif text-[22px] tracking-[0.1em] uppercase">MBS</text>
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-white">
+                <path d="M32 8 L35 20 L32 32 L29 20 Z" fill="white" />
+                <path d="M30 18 C 20 16 10 20 6 24 C 14 22 24 20 30 21 Z" fill="#e5e5e5" />
+                <path d="M34 18 C 44 16 54 20 58 24 C 50 22 40 20 34 21 Z" fill="#e5e5e5" />
+                <path d="M30 22 C 22 20 14 24 10 27 C 18 25 26 23 30 24 Z" fill="#a3a3a3" />
+                <path d="M34 22 C 42 20 50 24 54 27 C 46 25 38 23 34 24 Z" fill="#a3a3a3" />
+                <path d="M30 26 C 24 24 18 28 14 30 C 20 28 26 26 30 27 Z" fill="#525252" />
+                <path d="M34 26 C 40 24 46 28 50 30 C 44 28 38 26 34 27 Z" fill="#525252" />
+                <text x="50%" y="58" textAnchor="middle" fill="currentColor" className="font-serif text-[28px] tracking-[0.05em]">MBS</text>
               </svg>
             </Link>
             <p className="text-[14px] text-white/70 max-w-[250px]">
