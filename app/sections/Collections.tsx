@@ -12,37 +12,37 @@ const PROJECTS = [
     id: 1,
     name: "The Nightingale",
     category: "Leather",
-    image: "https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9?q=80&w=2069&auto=format&fit=crop",
+    video: "1190633829",
   },
   {
     id: 2,
     name: "Phantom Suite",
     category: "Wood",
-    image: "https://images.unsplash.com/photo-1550524514-4eb4f9443e0d?q=80&w=2070&auto=format&fit=crop",
+    video: "1190633962",
   },
   {
     id: 3,
     name: "Carbon Edition",
     category: "Carbon",
-    image: "https://images.unsplash.com/photo-1599839619722-39751411ea63?q=80&w=2072&auto=format&fit=crop",
+    video: "1190633689",
   },
   {
     id: 4,
     name: "Desert Rose",
     category: "Bespoke",
-    image: "https://images.unsplash.com/photo-1616423640778-28d1b53229bd?q=80&w=2070&auto=format&fit=crop",
+    video: "1190633829",
   },
   {
     id: 5,
     name: "Midnight Velvet",
     category: "Leather",
-    image: "https://images.unsplash.com/photo-1612089304386-e41c4f686ce8?q=80&w=2070&auto=format&fit=crop",
+    video: "1190633962",
   },
   {
     id: 6,
     name: "Heritage Line",
     category: "Wood",
-    image: "https://images.unsplash.com/photo-1520630737476-b6010d869ce0?q=80&w=2070&auto=format&fit=crop",
+    video: "1190633689",
   },
 ];
 
@@ -100,13 +100,13 @@ export function Collections() {
               transition={{ duration: 0.8, delay: (i % 3) * 0.12 }}
               className="group relative aspect-[4/3] rounded-lg overflow-hidden shadow-[0_4px_24px_rgba(0,0,0,0.3)] bg-[#1a1a1a]"
             >
-              <Image
-                src={project.image}
-                alt={project.name}
-                fill
-                className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] group-hover:scale-[1.04]"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-              />
+              <div className="absolute inset-0 transition-transform duration-700 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] group-hover:scale-[1.04]">
+                <iframe
+                  src={`https://player.vimeo.com/video/${project.video}?background=1&autoplay=1&loop=1&byline=0&title=0&muted=1`}
+                  allow="autoplay; fullscreen; picture-in-picture"
+                  className="absolute top-1/2 left-1/2 w-[180%] h-[180%] -translate-x-1/2 -translate-y-1/2 pointer-events-none"
+                />
+              </div>
               <div className="absolute inset-0 bg-black/0 transition-colors duration-500 group-hover:bg-black/40" />
               
               <div className="absolute inset-0 flex flex-col items-center justify-center opacity-0 transition-opacity duration-500 group-hover:opacity-100">
