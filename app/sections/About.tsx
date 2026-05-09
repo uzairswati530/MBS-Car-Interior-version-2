@@ -29,7 +29,7 @@ export function About() {
           >
             <motion.div style={{ y: y1 }} className="w-full h-full relative rotate-[-2deg] opacity-70 rounded-xl overflow-hidden">
               <Image
-                src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9?q=80&w=2069&auto=format&fit=crop"
+                src="https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=2070&auto=format&fit=crop"
                 alt="Studio Detail"
                 fill
                 className="object-cover"
@@ -47,7 +47,7 @@ export function About() {
           >
             <motion.div style={{ y: y2 }} className="w-full h-full relative rotate-[2deg] rounded-xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1599839619722-39751411ea63?q=80&w=2072&auto=format&fit=crop"
+                src="https://images.unsplash.com/photo-1611821064430-0d40221e4e03?q=80&w=2070&auto=format&fit=crop"
                 alt="Artisan at work"
                 fill
                 className="object-cover"
