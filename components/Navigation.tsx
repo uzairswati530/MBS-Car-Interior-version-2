@@ -40,7 +40,7 @@ export function Navigation() {
     <>
       <header
         className={cn(
-          "fixed top-0 left-0 right-0 h-[72px] z-50 transition-all duration-500",
+          "fixed top-0 left-0 right-0 h-[72px] z-[100] transition-all duration-500",
           scrolled
             ? "bg-[#0a0a0a]/90 backdrop-blur-xl border-b border-white/5"
             : "bg-transparent"
@@ -114,7 +114,7 @@ export function Navigation() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
-            className="fixed inset-0 z-50 bg-[#0a0a0a] flex flex-col items-center justify-center"
+            className="fixed inset-0 z-[90] bg-[#0a0a0a] flex flex-col items-center justify-center"
           >
             <nav className="flex flex-col items-center gap-8">
               {NAV_LINKS.map((link, i) => (
