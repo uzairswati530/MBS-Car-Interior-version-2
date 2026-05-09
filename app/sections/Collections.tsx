@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 const FILTERS = ["All", "Leather", "Wood", "Carbon", "Bespoke"];
