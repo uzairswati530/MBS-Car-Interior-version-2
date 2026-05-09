@@ -51,7 +51,7 @@ export function Preloader() {
             </motion.div>
             
             <motion.div
-              className="absolute top-1/2 left-0 right-0 h-[1px] bg-white/20 origin-center"
+              className="w-full h-[1px] bg-white/20 origin-center"
               initial={{ scaleX: 0 }}
               animate={{ scaleX: 1 }}
               transition={{ delay: 0.8, duration: 1, ease: [0.25, 0.46, 0.45, 0.94] }}
